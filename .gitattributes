@@ -1,0 +1,5 @@
+# Preserve the vendor IDE's GBK / CRLF files in clones and ZIP downloads.
+*.c -text
+*.h -text
+*.scw -text
+*.md text eol=lf

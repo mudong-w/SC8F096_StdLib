@@ -1,0 +1,15 @@
+# SCMCU IDE and XC8 build products
+*.scx
+*.hex
+*.cof
+*.lst
+*.obj
+*.map
+*.sdb
+*.sym
+*.hxl
+*.cmf
+*.as
+*.p1
+*.pre
+*.d
